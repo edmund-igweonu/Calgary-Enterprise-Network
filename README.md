@@ -4,10 +4,8 @@
 **Date:** May 2026
 
 ## Overview
-A production-grade three-tier hierarchical enterprise network built and 
-verified in Cisco Packet Tracer. Designed to demonstrate enterprise 
-networking skills relevant to Calgary employers across Oil & Gas, 
-Telecom, MSP, and Enterprise IT sectors.
+A three-tier hierarchical enterprise network built and verified in Cisco Packet Tracer,
+for a fictional three-floor office of 200 to 300 users.
 
 ## Topology
 - **Edge:** Cisco ASA 5505 Firewall with DMZ
